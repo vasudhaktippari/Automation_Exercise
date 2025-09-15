@@ -35,7 +35,7 @@ public class ExtentManager {
     private static ExtentReports createInstance(String suiteName) {
         String timestamp   = new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date());
         String dateFolder  = new SimpleDateFormat("yyyyMMdd").format(new Date());
-        String safeSuite   = (suiteName == null ? "TestSuite"
+        String safeSuite   = (suiteName == null ? "TestCases"
                            : suiteName.replaceAll("[^a-zA-Z0-9._-]", "_"));
 
         // <project-root>/src/test/resources/Reports/<YYYYMMDD>/<suite>_<timestamp>.html

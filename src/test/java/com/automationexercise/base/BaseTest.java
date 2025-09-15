@@ -42,7 +42,7 @@ public class BaseTest {
     private static final ThreadLocal<WebDriver> TL_DRIVER = new ThreadLocal<>();
 
     // Toggle: prefix first group in test name, e.g., "[smoke] verifyHomePageTitle"
-    private static final boolean PREFIX_GROUP_IN_NAME = true;
+    private static final boolean PREFIX_GROUP_IN_NAME = false;
 
     protected WebDriver getDriver() { return TL_DRIVER.get(); }
     protected ExtentTest getTest()  { return TL_TEST.get();  }

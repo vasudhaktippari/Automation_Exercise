@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>chrome - Smoke+Functional</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>42/2/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>153/17/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Sep 03 21:13:39 IST 2025</td>
+<td>Started on:</td><td>Thu Sep 11 08:47:35 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>572 seconds (572158 ms)</td>
+<tr><td>Total time:</td><td>1815 seconds (1815129 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td>functional negative ui Data-Driven smoke Regression </td>
 </tr><tr>
@@ -76,22 +76,24 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_001()'><b>TC_ECOM_TestCase_001</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
-<td><div><pre>java.lang.AssertionError: Page load time exceeded. expected [true] but found [false]
-	at com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_001(TC_ECOM_Tests.java:27)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace434008846", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace434008846'><pre>java.lang.AssertionError: Page load time exceeded. expected [true] but found [false]
+<td title='com.automationexercise.tests.PaymentPageTest.testCardNumberValidation()'><b>testCardNumberValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate card number is numeric<br>Parameters: Vasudha, 1.23457E+15, 123, 12, 2030</td>
+<td><div><pre>java.lang.AssertionError: ❌ Invalid card: 1.23457E+15 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testCardNumberValidation(PaymentPageTest.java:112)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace681887140", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace681887140'><pre>java.lang.AssertionError: ❌ Invalid card: 1.23457E+15 expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1590)
 	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_001(TC_ECOM_Tests.java:27)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.automationexercise.tests.PaymentPageTest.testCardNumberValidation(PaymentPageTest.java:112)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
 	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
@@ -100,43 +102,83 @@ function toggleAllBoxes() {
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
 	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
 	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at org.testng.TestRunner.privateRun(TestRunner.java:741)
 	at org.testng.TestRunner.run(TestRunner.java:616)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
 	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
 	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
 </pre></div></td>
-<td>34</td>
-<td>com.automationexercise.tests.TC_ECOM_Tests@395b56bb</td></tr>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testNameOnCardValidation()'><b>testNameOnCardValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate 'Name on Card' accepts alphabetic input<br>Parameters: (blank), 1.11122E+15, 321, 1, 2028</td>
+<td><div><pre>java.lang.AssertionError: ❌ Invalid name: (blank) expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testNameOnCardValidation(PaymentPageTest.java:99)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace770041316", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace770041316'><pre>java.lang.AssertionError: ❌ Invalid name: (blank) expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.testNameOnCardValidation(PaymentPageTest.java:99)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
 <tr>
 <td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: John@123#, validemail@example.com, Invalid Name TC, Testing invalid characters., INVALID_NAME</td>
 <td><div><pre>java.lang.RuntimeException: org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Press OK to proceed!}
-  (Session info: chrome=139.0.7258.155): Press OK to proceed!
+  (Session info: chrome=140.0.7339.82): Press OK to proceed!
 Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [888a6d45e64db5cc8efee924f8b55671, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.155, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\91951\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57798}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57798/devtoo..., se:cdpVersion: 139.0.7258.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 888a6d45e64db5cc8efee924f8b55671
-	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:139)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+Command: [4d6ef8eafd1a0ca18b4e86548201d324, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.82, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\AKASH\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62507}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62507/devtoo..., se:cdpVersion: 140.0.7339.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4d6ef8eafd1a0ca18b4e86548201d324
+	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:138)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
 Caused by: org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Press OK to proceed!}
-  (Session info: chrome=139.0.7258.155): Press OK to proceed!
+  (Session info: chrome=140.0.7339.82): Press OK to proceed!
 Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [888a6d45e64db5cc8efee924f8b55671, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.155, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\91951\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57798}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57798/devtoo..., se:cdpVersion: 139.0.7258.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 888a6d45e64db5cc8efee924f8b55671
+Command: [4d6ef8eafd1a0ca18b4e86548201d324, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.82, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\AKASH\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62507}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62507/devtoo..., se:cdpVersion: 140.0.7339.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4d6ef8eafd1a0ca18b4e86548201d324
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:136)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
@@ -150,20 +192,22 @@ Session ID: 888a6d45e64db5cc8efee924f8b55671
 	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
 	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:63)
-	... 20 more
-... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace494533629", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace494533629'><pre>java.lang.RuntimeException: org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Press OK to proceed!}
-  (Session info: chrome=139.0.7258.155): Press OK to proceed!
+	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:64)
+	... 22 more
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1710883419", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1710883419'><pre>java.lang.RuntimeException: org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Press OK to proceed!}
+  (Session info: chrome=140.0.7339.82): Press OK to proceed!
 Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [888a6d45e64db5cc8efee924f8b55671, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.155, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\91951\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57798}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57798/devtoo..., se:cdpVersion: 139.0.7258.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 888a6d45e64db5cc8efee924f8b55671
-	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:139)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+Command: [4d6ef8eafd1a0ca18b4e86548201d324, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.82, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\AKASH\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62507}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62507/devtoo..., se:cdpVersion: 140.0.7339.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4d6ef8eafd1a0ca18b4e86548201d324
+	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:138)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
 	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
@@ -172,24 +216,24 @@ Session ID: 888a6d45e64db5cc8efee924f8b55671
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
 	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
 	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at org.testng.TestRunner.privateRun(TestRunner.java:741)
 	at org.testng.TestRunner.run(TestRunner.java:616)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
 	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
 	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
 Caused by: org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Press OK to proceed!}
-  (Session info: chrome=139.0.7258.155): Press OK to proceed!
+  (Session info: chrome=140.0.7339.82): Press OK to proceed!
 Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [888a6d45e64db5cc8efee924f8b55671, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.155, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\91951\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57798}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57798/devtoo..., se:cdpVersion: 139.0.7258.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 888a6d45e64db5cc8efee924f8b55671
+Command: [4d6ef8eafd1a0ca18b4e86548201d324, findElement {value=.status.alert-success, .status.alert, .error, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.82, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\AKASH\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62507}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62507/devtoo..., se:cdpVersion: 140.0.7339.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4d6ef8eafd1a0ca18b4e86548201d324
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:136)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
@@ -203,11 +247,618 @@ Session ID: 888a6d45e64db5cc8efee924f8b55671
 	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
 	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:63)
-	... 20 more
+	at com.automationexercise.tests.ContactUsTest.testContactUsForm(ContactUsTest.java:64)
+	... 22 more
 </pre></div></td>
-<td>6</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
+<td>3</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testNameOnCardValidation()'><b>testNameOnCardValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate 'Name on Card' accepts alphabetic input<br>Parameters: Test123, abc123, 12, 15, 20ab</td>
+<td><div><pre>java.lang.AssertionError: ❌ Invalid name: Test123 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testNameOnCardValidation(PaymentPageTest.java:99)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace93788308", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace93788308'><pre>java.lang.AssertionError: ❌ Invalid name: Test123 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.testNameOnCardValidation(PaymentPageTest.java:99)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces()'><b>verifyFirstNameAcceptsOnlyAlphabetsAndSpaces</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: J@ne, false</td>
+<td><div><pre>java.lang.AssertionError: Expected FIRST NAME to be invalid, but browser reports valid expected [false] but found [true]
+	at com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces(LoginTest.java:668)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1012098166", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1012098166'><pre>java.lang.AssertionError: Expected FIRST NAME to be invalid, but browser reports valid expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces(LoginTest.java:668)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>7</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testExpiryValidation()'><b>testExpiryValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate expiry month/year<br>Parameters: (blank), 1.11122E+15, 321, 1, 2028</td>
+<td><div><pre>java.lang.AssertionError: ❌ Invalid expiry: 1/2028 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testExpiryValidation(PaymentPageTest.java:148)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace429333553", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace429333553'><pre>java.lang.AssertionError: ❌ Invalid expiry: 1/2028 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.testExpiryValidation(PaymentPageTest.java:148)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces()'><b>verifyFirstNameAcceptsOnlyAlphabetsAndSpaces</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters:    , false</td>
+<td><div><pre>java.lang.AssertionError: Expected FIRST NAME to be invalid, but browser reports valid expected [false] but found [true]
+	at com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces(LoginTest.java:668)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2138825213", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2138825213'><pre>java.lang.AssertionError: Expected FIRST NAME to be invalid, but browser reports valid expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces(LoginTest.java:668)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>7</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testExpiryValidation()'><b>testExpiryValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate expiry month/year<br>Parameters: Test123, abc123, 12, 15, 20ab</td>
+<td><div><pre>java.lang.AssertionError: ❌ Invalid expiry: 15/20ab expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testExpiryValidation(PaymentPageTest.java:148)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1068568986", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1068568986'><pre>java.lang.AssertionError: ❌ Invalid expiry: 15/20ab expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.testExpiryValidation(PaymentPageTest.java:148)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing()'><b>verifyRegistrationRejectsWhenRequiredFieldMissing</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TempUser, reg_req_{{unique}}@ex.com, Test1234, 1, January, 2000, John, Doe, 123 Street, , ON, Toronto, M1A1A1, 1234567</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with text: 
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+	at com.automationexercise.pages.AccountInformationPage.setCountry(AccountInformationPage.java:184)
+	at com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing(LoginTest.java:742)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1869091939", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1869091939'><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with text: 
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+	at com.automationexercise.pages.AccountInformationPage.setCountry(AccountInformationPage.java:184)
+	at com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing(LoginTest.java:742)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>16</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCardNumberValidation()'><b>testCardNumberValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate card number is numeric<br>Parameters: Test123, abc123, 12, 15, 20ab</td>
+<td><div><pre>java.lang.AssertionError: ❌ Invalid card: abc123 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testCardNumberValidation(PaymentPageTest.java:112)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1127834249", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1127834249'><pre>java.lang.AssertionError: ❌ Invalid card: abc123 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.testCardNumberValidation(PaymentPageTest.java:112)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyNameFieldRejectsOnlyNumericInput()'><b>verifyNameFieldRejectsOnlyNumericInput</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td><div><pre>java.lang.AssertionError: Signup accepted numeric-only name, but it should have been rejected! expected [false] but found [true]
+	at com.automationexercise.tests.LoginTest.verifyNameFieldRejectsOnlyNumericInput(LoginTest.java:598)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace196714152", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace196714152'><pre>java.lang.AssertionError: Signup accepted numeric-only name, but it should have been rejected! expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.LoginTest.verifyNameFieldRejectsOnlyNumericInput(LoginTest.java:598)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>4</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCvcThreeDigitValidation()'><b>testCvcThreeDigitValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate CVC length is 3 digits<br>Parameters: Test123, abc123, 12, 15, 20ab</td>
+<td><div><pre>java.lang.AssertionError: ❌ CVC not 3 digits: 12 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testCvcThreeDigitValidation(PaymentPageTest.java:135)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace292760134", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace292760134'><pre>java.lang.AssertionError: ❌ CVC not 3 digits: 12 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.testCvcThreeDigitValidation(PaymentPageTest.java:135)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyMultipleProductsCanBeAddedToCart()'><b>verifyMultipleProductsCanBeAddedToCart</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td><div><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=140.0.7339.82)
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [186f3269678a0ce236db9b8fa284e3f9, clickElement {id=f.6C5659AAF497EDE1C063E6D5A0EE6BE3.d.F17766A31B8506D5EBCD949B04AE033C.e.29}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.82, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\AKASH\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49416}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49416/devtoo..., se:cdpVersion: 140.0.7339.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (186f3269678a0ce236db9b8fa284e3f9)] -&gt; xpath: //a[contains(text(),&apos;Add to cart&apos;)]]
+Session ID: 186f3269678a0ce236db9b8fa284e3f9
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at com.automationexercise.pages.ProductPage.addMultipleProductsToCart(ProductPage.java:660)
+	at com.automationexercise.tests.ProductPageTest.verifyMultipleProductsCanBeAddedToCart(ProductPageTest.java:115)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1327809234", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1327809234'><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=140.0.7339.82)
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.15&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [186f3269678a0ce236db9b8fa284e3f9, clickElement {id=f.6C5659AAF497EDE1C063E6D5A0EE6BE3.d.F17766A31B8506D5EBCD949B04AE033C.e.29}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.82, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\AKASH\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49416}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49416/devtoo..., se:cdpVersion: 140.0.7339.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (186f3269678a0ce236db9b8fa284e3f9)] -&gt; xpath: //a[contains(text(),&apos;Add to cart&apos;)]]
+Session ID: 186f3269678a0ce236db9b8fa284e3f9
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at com.automationexercise.pages.ProductPage.addMultipleProductsToCart(ProductPage.java:660)
+	at com.automationexercise.tests.ProductPageTest.verifyMultipleProductsCanBeAddedToCart(ProductPageTest.java:115)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>14</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWeakPassword()'><b>verifyRegistrationRejectsWeakPassword</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td><div><pre>java.lang.AssertionError: Account should NOT be created with weak/short password, but it was! expected [false] but found [true]
+	at com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWeakPassword(LoginTest.java:561)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace528785855", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace528785855'><pre>java.lang.AssertionError: Account should NOT be created with weak/short password, but it was! expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWeakPassword(LoginTest.java:561)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>9</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCardNumberValidation()'><b>testCardNumberValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate card number is numeric<br>Parameters: (blank), 1.11122E+15, 321, 1, 2028</td>
+<td><div><pre>java.lang.AssertionError: ❌ Invalid card: 1.11122E+15 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.testCardNumberValidation(PaymentPageTest.java:112)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1597515652", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1597515652'><pre>java.lang.AssertionError: ❌ Invalid card: 1.11122E+15 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.testCardNumberValidation(PaymentPageTest.java:112)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyFilterProductsByCategory()'><b>verifyFilterProductsByCategory</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td><div><pre>java.lang.AssertionError: Not all products belong to Women category expected [true] but found [false]
+	at com.automationexercise.tests.ProductPageTest.verifyFilterProductsByCategory(ProductPageTest.java:267)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2018584717", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2018584717'><pre>java.lang.AssertionError: Not all products belong to Women category expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.ProductPageTest.verifyFilterProductsByCategory(ProductPageTest.java:267)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces()'><b>verifyFirstNameAcceptsOnlyAlphabetsAndSpaces</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: 12345, false</td>
+<td><div><pre>java.lang.AssertionError: Expected FIRST NAME to be invalid, but browser reports valid expected [false] but found [true]
+	at com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces(LoginTest.java:668)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace991805955", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace991805955'><pre>java.lang.AssertionError: Expected FIRST NAME to be invalid, but browser reports valid expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces(LoginTest.java:668)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</pre></div></td>
+<td>8</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
@@ -218,215 +869,770 @@ Session ID: 888a6d45e64db5cc8efee924f8b55671
 <td><b>Instance</b></td>
 </tr>
 <tr>
+<td title='com.automationexercise.tests.LoginTest.verifyFirstNameAcceptsOnlyAlphabetsAndSpaces()'><b>verifyFirstNameAcceptsOnlyAlphabetsAndSpaces</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: Mary Jane, true</td>
+<td></td>
+<td>13</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
 <td title='com.automationexercise.tests.LoginTest.verifyAddressInformationHeaderIsDisplayed()'><b>verifyAddressInformationHeaderIsDisplayed</b><br>Test class: com.automationexercise.tests.LoginTest</td>
 <td></td>
-<td>5</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.SubscriptionTest.testSubscriptionForm()'><b>testSubscriptionForm</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: , Please fill out this field</td>
-<td></td>
-<td>35</td>
-<td>com.automationexercise.tests.SubscriptionTest@68044f4</td></tr>
-<tr>
-<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest</td>
-<td></td>
-<td>5</td>
-<td>com.automationexercise.tests.SubscriptionTest@68044f4</td></tr>
-<tr>
-<td title='com.automationexercise.tests.HomePageTest.verifyHomePageTitle()'><b>verifyHomePageTitle</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
-<td></td>
-<td>6</td>
-<td>com.automationexercise.tests.HomePageTest@6955cb39</td></tr>
-<tr>
-<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_005()'><b>TC_ECOM_TestCase_005</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.TC_ECOM_Tests@395b56bb</td></tr>
-<tr>
-<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: Invalid, invalid-email, Test Error, Missing proper email format., Please enter a valid email address.</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.registerUserFromExcel()'><b>registerUserFromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TestUser2, user2_{{unique}}@example.com, Secret456, 25, June, 1990, yes, yes, Alice, Smith, TechCorp, 456 Second Ave, Suite 200, Canada, Ontario, Toronto, M5H 2N2, 14165550123</td>
-<td></td>
-<td>11</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_002()'><b>TC_ECOM_TestCase_002</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
-<td></td>
-<td>13</td>
-<td>com.automationexercise.tests.TC_ECOM_Tests@395b56bb</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.verifyUserRegistration()'><b>verifyUserRegistration</b><br>Test class: com.automationexercise.tests.LoginTest</td>
-<td></td>
-<td>13</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.verifyLoginWithInvalidCredentialsFromExcel()'><b>verifyLoginWithInvalidCredentialsFromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: fakeuser@example.com, wrongPassword123, Your email or password is incorrect!</td>
-<td></td>
-<td>13</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>4</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
 <tr>
 <td title='com.automationexercise.tests.ContactUsTest.verifyAllInputFieldsVisible()'><b>verifyAllInputFieldsVisible</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
 <td></td>
-<td>2</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
+<td>32</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
 <tr>
-<td title='com.automationexercise.tests.SubscriptionTest.testSubscriptionForm()'><b>testSubscriptionForm</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: valid@example.com, You have been successfully subscribed!</td>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/contact_us</td>
 <td></td>
 <td>3</td>
-<td>com.automationexercise.tests.SubscriptionTest@68044f4</td></tr>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
 <tr>
-<td title='com.automationexercise.tests.LoginTest.verifyLoginHeaderVisible()'><b>verifyLoginHeaderVisible</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/test_cases</td>
 <td></td>
 <td>2</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
 <tr>
-<td title='com.automationexercise.tests.LoginTest.verifyNewUserSignupHeaderVisible()'><b>verifyNewUserSignupHeaderVisible</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td title='com.automationexercise.tests.ProductPageTest.verifyViewProductDetails()'><b>verifyViewProductDetails</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
 <td></td>
 <td>4</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
 <tr>
-<td title='com.automationexercise.tests.LoginTest.verifyLoginButtonVisibleAndClickable()'><b>verifyLoginButtonVisibleAndClickable</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td title='com.automationexercise.tests.CartPageTest.loginAndAddSecondAndThirdProduct()'><b>loginAndAddSecondAndThirdProduct</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>14</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testPlaceOrderAndDownloadInvoice()'><b>testPlaceOrderAndDownloadInvoice</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Place order and download invoice when inputs are valid<br>Parameters: Vasudha, 1.23457E+15, 123, 12, 2030</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyCartIcon()'><b>verifyCartIcon</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
 <td></td>
 <td>3</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
 <tr>
-<td title='com.automationexercise.tests.LoginTest.verifySignUpButtonVisibleAndClickable()'><b>verifySignUpButtonVisibleAndClickable</b><br>Test class: com.automationexercise.tests.LoginTest</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: Long Text, longtext@example.com, Test Long, Lorem ipsum dolor sit amet..., Success! Your details have been submitted successfully.</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
-<tr>
-<td title='com.automationexercise.tests.HomePageTest.verifyLogoIsDisplayed()'><b>verifyLogoIsDisplayed</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
-<td></td>
-<td>5</td>
-<td>com.automationexercise.tests.HomePageTest@6955cb39</td></tr>
-<tr>
-<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: John Doe, john@example.com, Test Subject 1, This is a test message., Success! Your details have been submitted successfully.</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
-<tr>
-<td title='com.automationexercise.tests.ContactUsTest.verifySubmitButtonEnabled()'><b>verifySubmitButtonEnabled</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
-<td></td>
-<td>4</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
-<tr>
-<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_003()'><b>TC_ECOM_TestCase_003</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
-<td></td>
-<td>33</td>
-<td>com.automationexercise.tests.TC_ECOM_Tests@395b56bb</td></tr>
-<tr>
-<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest</td>
-<td></td>
-<td>55</td>
-<td>com.automationexercise.tests.SubscriptionTest@68044f4</td></tr>
-<tr>
-<td title='com.automationexercise.tests.SubscriptionTest.testSubscriptionForm()'><b>testSubscriptionForm</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: invalidemail, Please include an '@' in the email address</td>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/</td>
 <td></td>
 <td>6</td>
-<td>com.automationexercise.tests.SubscriptionTest@68044f4</td></tr>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
 <tr>
-<td title='com.automationexercise.tests.ContactUsTest.verifyContactUsPageTitle()'><b>verifyContactUsPageTitle</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td title='com.automationexercise.tests.ProductPageTest.verifyReviewWithInvalidEmail2()'><b>verifyReviewWithInvalidEmail2</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
 <td></td>
-<td>16</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
 <tr>
-<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_004()'><b>TC_ECOM_TestCase_004</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
-<td></td>
-<td>2</td>
-<td>com.automationexercise.tests.TC_ECOM_Tests@395b56bb</td></tr>
-<tr>
-<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest</td>
-<td></td>
-<td>21</td>
-<td>com.automationexercise.tests.SubscriptionTest@68044f4</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.verifyLoginWithValidEmailAndWrongPassword()'><b>verifyLoginWithValidEmailAndWrongPassword</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: fakeuser@example.com, wrongPassword123, Your email or password is incorrect!</td>
-<td></td>
-<td>13</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.ContactUsTest.verifyContactUsPageLoadsProperly()'><b>verifyContactUsPageLoadsProperly</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
-<td></td>
-<td>2</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.verifySignUpWithInvalidEmailFormat_FromExcel()'><b>verifySignUpWithInvalidEmailFormat_FromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: John, plainaddress, include an '@'</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.registerUserFromExcel()'><b>registerUserFromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TestUser3, user3_{{unique}}@example.com, MyPass789, 5, January, 2000, no, TRUE, Bob, Williams, GlobalInc, 789 Third Blvd, , Australia, Victoria, Melbourne, 3000, 61390123456</td>
-<td></td>
-<td>29</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.ContactUsTest.verifyPlaceholderTexts()'><b>verifyPlaceholderTexts</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
-<tr>
-<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: Jane Smith, jane@example.com, Feedback, Loved the website!, Success! Your details have been submitted successfully.</td>
+<td title='com.automationexercise.tests.ContactUsTest.verifyLoginSignupIcon()'><b>verifyLoginSignupIcon</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
 <td></td>
 <td>4</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
 <tr>
-<td title='com.automationexercise.tests.LoginTest.verifyEnterAccountInformationHeaderIsDisplayed()'><b>verifyEnterAccountInformationHeaderIsDisplayed</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td title='com.automationexercise.tests.ProductPageTest.verifyAddProductFromDetailsPage()'><b>verifyAddProductFromDetailsPage</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
 <td></td>
-<td>4</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>11</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
 <tr>
-<td title='com.automationexercise.tests.ContactUsTest.verifyFeedbackSectionVisible()'><b>verifyFeedbackSectionVisible</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td title='com.automationexercise.tests.ProductPageTest.verifySearchWithAlternateProductNames()'><b>verifySearchWithAlternateProductNames</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
 <td></td>
-<td>2</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
+<td>15</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
 <tr>
-<td title='com.automationexercise.tests.LoginTest.verifyLogout()'><b>verifyLogout</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: akashmangond6656@gmail.com, NrXqTP9VxF@Yt</td>
+<td title='com.automationexercise.tests.PaymentPageTest.testNameOnCardValidation()'><b>testNameOnCardValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate 'Name on Card' accepts alphabetic input<br>Parameters: Vasudha, 1.23457E+15, 123, 12, 2030</td>
 <td></td>
-<td>26</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.SubscriptionTest@68044f4</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.verifyLoginPageIsDisplayed()'><b>verifyLoginPageIsDisplayed</b><br>Test class: com.automationexercise.tests.LoginTest</td>
-<td></td>
-<td>3</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
-<tr>
-<td title='com.automationexercise.tests.LoginTest.verifyLogin()'><b>verifyLogin</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: akashmangond6656@gmail.com, NrXqTP9VxF@Yt</td>
-<td></td>
-<td>38</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
 <tr>
 <td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: Empty, , No Email, No email provided., Email is required.</td>
 <td></td>
 <td>3</td>
-<td>com.automationexercise.tests.ContactUsTest@3a1dd365</td></tr>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.testSubscriptionForm()'><b>testSubscriptionForm</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: , Please fill out this field</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyFilterByBrand()'><b>verifyFilterByBrand</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyProductSearchDisplaysResults()'><b>verifyProductSearchDisplaysResults</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyBrandsSectionVisible()'><b>verifyBrandsSectionVisible</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>10</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.clickHere()'><b>clickHere</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>7</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VeriryLoginPageDisplyed()'><b>VeriryLoginPageDisplyed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VerifyAddressIsDisplayed()'><b>VerifyAddressIsDisplayed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>9</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.verifyLogoIsDisplayed()'><b>verifyLogoIsDisplayed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.verifyScroll()'><b>verifyScroll</b><br>Test class: com.automationexercise.tests.CartPageTest<br>Parameters: [Ljava.lang.Object;@4be6ab3b</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySearchWithEmptyInput()'><b>verifySearchWithEmptyInput</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyUserRegistration()'><b>verifyUserRegistration</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySubmitProductReview()'><b>verifySubmitProductReview</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VeriryHomePageDisplyed()'><b>VeriryHomePageDisplyed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
 <tr>
 <td title='com.automationexercise.tests.LoginTest.registerUserFromExcel()'><b>registerUserFromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TestUser1, user1_{{unique}}@example.com, Password123, 10, May, 1995, TRUE, FALSE, John, Doe, TestCompany, 123 Main Street, Apt 1, United States, California, Los Angeles, 90001, 1234567890</td>
 <td></td>
+<td>12</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyAddProductToCart()'><b>verifyAddProductToCart</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>7</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TC_VideoTutorialsTest.TC_CheckVideoTutorialsIcon()'><b>TC_CheckVideoTutorialsIcon</b><br>Test class: com.automationexercise.tests.TC_VideoTutorialsTest</td>
+<td></td>
+<td>12</td>
+<td>com.automationexercise.tests.TC_VideoTutorialsTest@18b0930f</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/products</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/api_list</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VeriryApiPageDisplyed()'><b>VeriryApiPageDisplyed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCvcNumericValidation()'><b>testCvcNumericValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate CVC is numeric<br>Parameters: Vasudha, 1.23457E+15, 123, 12, 2030</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testPlaceOrderAndDownloadInvoice()'><b>testPlaceOrderAndDownloadInvoice</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Place order and download invoice when inputs are valid<br>Parameters: Test123, abc123, 12, 15, 20ab</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyProductPageLoads()'><b>verifyProductPageLoads</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/login</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.AddCommentAndPlaceOrder()'><b>AddCommentAndPlaceOrder</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>11</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.ClickOnLogo()'><b>ClickOnLogo</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySearchWithSpacesOnly()'><b>verifySearchWithSpacesOnly</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing()'><b>verifyRegistrationRejectsWhenRequiredFieldMissing</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TempUser, reg_req_{{unique}}@ex.com, Test1234, 1, January, 2000, John, Doe, 123 Street, Canada, , Toronto, M1A1A1, 1234567</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyFileUploadWithDifferentTypes()'><b>verifyFileUploadWithDifferentTypes</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: C:\Users\AKASH\eclipse-workspace\Automation_project_A1\src\test\resources\Testdata\sample_file.txt</td>
+<td></td>
+<td>32</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifySignUpButtonVisibleAndClickable()'><b>verifySignUpButtonVisibleAndClickable</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyLoginWithInvalidCredentials()'><b>verifyLoginWithInvalidCredentials</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: fakeuser@example.com, wrongPassword123, Your email or password is incorrect!</td>
+<td></td>
+<td>15</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/test_cases</td>
+<td></td>
+<td>9</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VeriryProductPageDisplyed()'><b>VeriryProductPageDisplyed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/api_list</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyLogoIsDisplayed()'><b>verifyLogoIsDisplayed</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.registerUserFromExcel()'><b>registerUserFromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TestUser2, user2_{{unique}}@example.com, Secret456, 25, June, 1990, yes, yes, Alice, Smith, TechCorp, 456 Second Ave, Suite 200, Canada, Ontario, Toronto, M5H 2N2, 14165550123</td>
+<td></td>
+<td>12</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyNewUserSignupHeaderVisible()'><b>verifyNewUserSignupHeaderVisible</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.testSubscriptionForm()'><b>testSubscriptionForm</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: invalidemail, Please include an '@' in the email address</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyNavigationFromHomePage()'><b>verifyNavigationFromHomePage</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>39</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_001()'><b>TC_ECOM_TestCase_001</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.TC_ECOM_Tests@5f7b97da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: Jane Smith, jane@example.com, Feedback, Loved the website!, Success! Your details have been submitted successfully.</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCvcNumericValidation()'><b>testCvcNumericValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate CVC is numeric<br>Parameters: (blank), 1.11122E+15, 321, 1, 2028</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySubscriptionWithInvalidEmail()'><b>verifySubscriptionWithInvalidEmail</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySubscriptionWithInvalidEmail1()'><b>verifySubscriptionWithInvalidEmail1</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyLoginButtonVisibleAndClickable()'><b>verifyLoginButtonVisibleAndClickable</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td></td>
+<td>31</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyViewProductIconNavigatesToDetails()'><b>verifyViewProductIconNavigatesToDetails</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyFileUploadWithDifferentTypes()'><b>verifyFileUploadWithDifferentTypes</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: C:\Users\AKASH\eclipse-workspace\Automation_project_A1\src\test\resources\Testdata\sample_pdf.pdf</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing()'><b>verifyRegistrationRejectsWhenRequiredFieldMissing</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TempUser, reg_req_{{unique}}@ex.com, Test1234, 1, January, 2000, John, Doe, , Canada, ON, Toronto, M1A1A1, 1234567</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCvcNumericValidation()'><b>testCvcNumericValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate CVC is numeric<br>Parameters: Test123, abc123, 12, 15, 20ab</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/cart</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/cart</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySearchWithCaseInsensitiveName()'><b>verifySearchWithCaseInsensitiveName</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/</td>
+<td></td>
+<td>10</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/cart</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyRecommendedItemsVisible()'><b>verifyRecommendedItemsVisible</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySearchWithNoResults()'><b>verifySearchWithNoResults</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>21</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySearchWithSpecialCharacters()'><b>verifySearchWithSpecialCharacters</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>15</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyFilterByCategory()'><b>verifyFilterByCategory</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.RemoveProductFromCart()'><b>RemoveProductFromCart</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>20</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyProductImageZoomNotSupported()'><b>verifyProductImageZoomNotSupported</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>18</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.testSubscriptionForm()'><b>testSubscriptionForm</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: valid@example.com, You have been successfully subscribed!</td>
+<td></td>
+<td>9</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyEnterAccountInformationHeaderIsDisplayed()'><b>verifyEnterAccountInformationHeaderIsDisplayed</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyNewsletterSubscription()'><b>verifyNewsletterSubscription</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyFeedbackSectionVisible()'><b>verifyFeedbackSectionVisible</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyLogout()'><b>verifyLogout</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: akashmangond6656@gmail.com, NrXqTP9VxF@Yt</td>
+<td></td>
+<td>7</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.clikOnCkeckoutWithouLogin()'><b>clikOnCkeckoutWithouLogin</b><br>Test class: com.automationexercise.tests.CartPageTest<br>Parameters: [Ljava.lang.Object;@2a118642</td>
+<td></td>
+<td>9</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyTestCasesButton()'><b>verifyTestCasesButton</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyAPITestingButton()'><b>verifyAPITestingButton</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyFeaturesItemsVisible()'><b>verifyFeaturesItemsVisible</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySearchWithPartialProductName()'><b>verifySearchWithPartialProductName</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifySignUpWithInvalidEmailFormat_FromExcel()'><b>verifySignUpWithInvalidEmailFormat_FromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: John, plainaddress, include an '@'</td>
+<td></td>
+<td>18</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyHomePageTitle()'><b>verifyHomePageTitle</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/contact_us</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyBlueTopCardInfoAndImageDisplayed()'><b>verifyBlueTopCardInfoAndImageDisplayed</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifySubscriptionWithInvalidEmail_BAt()'><b>verifySubscriptionWithInvalidEmail_BAt</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifySliderNavigation()'><b>verifySliderNavigation</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/products</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyCategoryItemsVisibleAndClickable()'><b>verifyCategoryItemsVisibleAndClickable</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>34</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/contact_us</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_002()'><b>TC_ECOM_TestCase_002</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
+<td></td>
 <td>13</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>com.automationexercise.tests.TC_ECOM_Tests@5f7b97da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/test_cases</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing()'><b>verifyRegistrationRejectsWhenRequiredFieldMissing</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TempUser, reg_req_{{unique}}@ex.com, Test1234, 1, January, 2000, John, Doe, 123 Street, Canada, ON, Toronto, M1A1A1, </td>
+<td></td>
+<td>17</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/login</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyProductsIcon()'><b>verifyProductsIcon</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>20</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCvcThreeDigitValidation()'><b>testCvcThreeDigitValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate CVC length is 3 digits<br>Parameters: (blank), 1.11122E+15, 321, 1, 2028</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.ProceedToCheckOut()'><b>ProceedToCheckOut</b><br>Test class: com.automationexercise.tests.CartPageTest<br>Parameters: [Ljava.lang.Object;@68671d61</td>
+<td></td>
+<td>20</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyLoginWithValidEmailAndWrongPassword()'><b>verifyLoginWithValidEmailAndWrongPassword</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: fakeuser@example.com, wrongPassword123, Your email or password is incorrect!</td>
+<td></td>
+<td>14</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyLogo()'><b>verifyLogo</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VeriryCartPageDisplyed()'><b>VeriryCartPageDisplyed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testCvcThreeDigitValidation()'><b>testCvcThreeDigitValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate CVC length is 3 digits<br>Parameters: Vasudha, 1.23457E+15, 123, 12, 2030</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/products</td>
+<td></td>
+<td>9</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: Long Text, longtext@example.com, Test Long, Lorem ipsum dolor sit amet..., Success! Your details have been submitted successfully.</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyNoteMessageOnContactUsPage()'><b>verifyNoteMessageOnContactUsPage</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing()'><b>verifyRegistrationRejectsWhenRequiredFieldMissing</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TempUser, reg_req_{{unique}}@ex.com, Test1234, 1, January, 2000, John, Doe, 123 Street, Canada, ON, Toronto, , 1234567</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testExpiryValidation()'><b>testExpiryValidation</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Validate expiry month/year<br>Parameters: Vasudha, 1.23457E+15, 123, 12, 2030</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyProductPriceIsDisplayed()'><b>verifyProductPriceIsDisplayed</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.addFirstProduct()'><b>addFirstProduct</b><br>Test class: com.automationexercise.tests.CartPageTest<br>Parameters: [Ljava.lang.Object;@41a001c1</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/login</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyHomeIcon()'><b>verifyHomeIcon</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_004()'><b>TC_ECOM_TestCase_004</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.TC_ECOM_Tests@5f7b97da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyReviewWithInvalidEmail()'><b>verifyReviewWithInvalidEmail</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/products</td>
+<td></td>
+<td>18</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/login</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyLogin()'><b>verifyLogin</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: akashmangond6656@gmail.com, NrXqTP9VxF@Yt</td>
+<td></td>
+<td>14</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
 <tr>
 <td title='com.automationexercise.tests.LoginTest.verifySignUpSectionIsDisplayed()'><b>verifySignUpSectionIsDisplayed</b><br>Test class: com.automationexercise.tests.LoginTest</td>
 <td></td>
 <td>2</td>
-<td>com.automationexercise.tests.LoginTest@6b7906b3</td></tr>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
 <tr>
-<td title='com.automationexercise.tests.TC_VideoTutorialsTest.TC_CheckVideoTutorialsIcon()'><b>TC_CheckVideoTutorialsIcon</b><br>Test class: com.automationexercise.tests.TC_VideoTutorialsTest</td>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/cart</td>
 <td></td>
-<td>14</td>
-<td>com.automationexercise.tests.TC_VideoTutorialsTest@256f8274</td></tr>
+<td>3</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyLoginPageIsDisplayed()'><b>verifyLoginPageIsDisplayed</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td></td>
+<td>32</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: John Doe, john@example.com, Test Subject 1, This is a test message., Success! Your details have been submitted successfully.</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing()'><b>verifyRegistrationRejectsWhenRequiredFieldMissing</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TempUser, reg_req_{{unique}}@ex.com, Test1234, 1, January, 2000, John, Doe, 123 Street, Canada, ON, , M1A1A1, 1234567</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/contact_us</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyFileUploadWithDifferentTypes()'><b>verifyFileUploadWithDifferentTypes</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: C:\Users\AKASH\eclipse-workspace\Automation_project_A1\src\test\resources\Testdata\sample_image.jpg</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyContactUsPageLoadsProperly()'><b>verifyContactUsPageLoadsProperly</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.registerUserFromExcel()'><b>registerUserFromExcel</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TestUser3, user3_{{unique}}@example.com, MyPass789, 5, January, 2000, no, TRUE, Bob, Williams, GlobalInc, 789 Third Blvd, , Australia, Victoria, Melbourne, 3000, 61390123456</td>
+<td></td>
+<td>11</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HomePageTest.verifyScrollToTopButtonFunctionality()'><b>verifyScrollToTopButtonFunctionality</b><br>Test class: com.automationexercise.tests.HomePageTest</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.HomePageTest@dfddc9a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyPlaceholderTexts()'><b>verifyPlaceholderTexts</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>32</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.ClickOnArrowAndPlaceOrderBtn()'><b>ClickOnArrowAndPlaceOrderBtn</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>10</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_003()'><b>TC_ECOM_TestCase_003</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.TC_ECOM_Tests@5f7b97da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VeriryTestCasePageDisplyed()'><b>VeriryTestCasePageDisplyed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyRegistrationRejectsWhenRequiredFieldMissing()'><b>verifyRegistrationRejectsWhenRequiredFieldMissing</b><br>Test class: com.automationexercise.tests.LoginTest<br>Parameters: TempUser, reg_req_{{unique}}@ex.com, Test1234, 1, January, 2000, , Doe, 123 Street, Canada, ON, Toronto, M1A1A1, 1234567</td>
+<td></td>
+<td>17</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscribeButtonEnabled()'><b>verifySubscribeButtonEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/api_list</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifySubscriptionSectionVisible()'><b>verifySubscriptionSectionVisible</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/</td>
+<td></td>
+<td>10</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.VeriryVedioTutorialPageDisplyed()'><b>VeriryVedioTutorialPageDisplyed</b><br>Test class: com.automationexercise.tests.CartPageTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailFieldEnabled()'><b>verifyEmailFieldEnabled</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/test_cases</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyContactUsPageTitle()'><b>verifyContactUsPageTitle</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.testContactUsForm()'><b>testContactUsForm</b><br>Test class: com.automationexercise.tests.ContactUsTest<br>Parameters: Invalid, invalid-email, Test Error, Missing proper email format., Please enter a valid email address.</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyUpdateCartQuantityNotAllowed()'><b>verifyUpdateCartQuantityNotAllowed</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LoginTest.verifyLoginHeaderVisible()'><b>verifyLoginHeaderVisible</b><br>Test class: com.automationexercise.tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.LoginTest@235a0c16</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TC_ECOM_Tests.TC_ECOM_TestCase_005()'><b>TC_ECOM_TestCase_005</b><br>Test class: com.automationexercise.tests.TC_ECOM_Tests</td>
+<td></td>
+<td>17</td>
+<td>com.automationexercise.tests.TC_ECOM_Tests@5f7b97da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifyVideoTutorialsIcon()'><b>verifyVideoTutorialsIcon</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyProductDetailsPageIsDisplayed()'><b>verifyProductDetailsPageIsDisplayed</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ContactUsTest.verifySubmitButtonEnabled()'><b>verifySubmitButtonEnabled</b><br>Test class: com.automationexercise.tests.ContactUsTest</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.ContactUsTest@2b5f4d54</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.testPlaceOrderAndDownloadInvoice()'><b>testPlaceOrderAndDownloadInvoice</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: Place order and download invoice when inputs are valid<br>Parameters: (blank), 1.11122E+15, 321, 1, 2028</td>
+<td></td>
+<td>0</td>
+<td>com.automationexercise.tests.PaymentPageTest@3a1dd365</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyAddProductWithSpecificQuantity()'><b>verifyAddProductWithSpecificQuantity</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CartPageTest.clikOnCkeckoutDisplaysLogin()'><b>clikOnCkeckoutDisplaysLogin</b><br>Test class: com.automationexercise.tests.CartPageTest<br>Parameters: [Ljava.lang.Object;@1d32bb76</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.CartPageTest@5a411614</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyViewCartFromPopupRedirectsToCart()'><b>verifyViewCartFromPopupRedirectsToCart</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SubscriptionTest.verifyEmailPlaceholder()'><b>verifyEmailPlaceholder</b><br>Test class: com.automationexercise.tests.SubscriptionTest<br>Parameters: https://automationexercise.com/api_list</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.SubscriptionTest@6b7906b3</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ProductPageTest.verifyFilterProductsByBrand()'><b>verifyFilterProductsByBrand</b><br>Test class: com.automationexercise.tests.ProductPageTest</td>
+<td></td>
+<td>13</td>
+<td>com.automationexercise.tests.ProductPageTest@2374d36a</td></tr>
 </table><p>
 </body>
 </html>

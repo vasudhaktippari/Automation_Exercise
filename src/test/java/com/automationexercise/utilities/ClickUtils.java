@@ -1,4 +1,3 @@
-// File: src/main/java/com/automationexercise/utilities/ClickUtils.java
 package com.automationexercise.utilities;
 
 import org.openqa.selenium.*;
